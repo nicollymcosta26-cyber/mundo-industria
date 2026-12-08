@@ -14,7 +14,7 @@ O avatar e o mapa 3D usam three.js, carregado de um CDN. Sem WebGL, o mapa volta
 ## O que tem no jogo
 
 - **Abertura e entrada em 3D:** a ilha do Mundo Indústria gira atrás do título. Depois do avatar, o Guia Simonsen recebe a pessoa na frente do Edifício Roberto Simonsen, e a câmera voa até o mapa.
-- **Avatar 3D:** pele, rosto, barba, cabelo, roupa, óculos, crachá da casa e acessórios que se ganham com carimbos.
+- **Avatar 3D:** 12 abas de personalização: pele, rosto (olhos, boca, sardas), 14 cabelos em 12 cores, barba, 9 roupas, calça e calçado, tatuagens, chapéus, brincos e acessórios (mochila, relógio, cachecol, bolsa, gravata-borboleta), óculos, crachá da casa e itens que se ganham com carimbos.
 - **Mapa 3D como hub:** cada mundo tem seu marco.
   - CNI: fábricas.
   - SESI: saúde e segurança.
